@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hiver Email Reply Checker</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Hiver Challenge</p>
+          <h1>Email Reply Generator + Evaluation Demo</h1>
+          <p class="subcopy">
+            Use this page to test reply generation and evaluation against the backend.
+          </p>
+          <div class="hero-actions">
+            <button id="loadDemoBtn" class="secondary-btn" type="button">Load demo data</button>
+            <a class="link-btn" href="/health" target="_blank" rel="noreferrer">Check health</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Current status</h2>
+          <pre id="statusBox">Ready</pre>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="panel-head">
+            <h2>Generate Reply</h2>
+            <p>Send email subject and body to Claude.</p>
+          </div>
+
+          <form id="generateForm" class="form">
+            <label>
+              <span>Email Subject</span>
+              <input id="generateSubject" name="email_subject" type="text" placeholder="Quick shift on Thursday sync?" />
+            </label>
+
+            <label>
+              <span>Email Body</span>
+              <textarea id="generateBody" name="email_body" rows="8" placeholder="Paste the incoming email here..."></textarea>
+            </label>
+
+            <button class="primary-btn" type="submit">Generate Reply</button>
+          </form>
+
+          <div class="output-block">
+            <div class="output-label">Generated Reply</div>
+            <pre id="generatedReplyBox">No reply generated yet.</pre>
+          </div>
+
+          <div class="output-block">
+            <div class="output-label">Raw Response</div>
+            <pre id="generateRawBox">Waiting for request...</pre>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <h2>Evaluate Reply</h2>
+            <p>Compare a generated reply against the benchmark dataset.</p>
+          </div>
+
+          <form id="evaluateForm" class="form">
+            <label>
+              <span>Benchmark ID</span>
+              <input id="benchmarkId" name="benchmark_id" type="number" min="1" step="1" placeholder="1" />
+            </label>
+
+            <label>
+              <span>Email Subject</span>
+              <input id="evaluateSubject" name="email_subject" type="text" placeholder="Quick shift on Thursday sync?" />
+            </label>
+
+            <label>
+              <span>Email Body</span>
+              <textarea id="evaluateBody" name="email_body" rows="6" placeholder="Paste the incoming email here..."></textarea>
+            </label>
+
+            <label>
+              <span>Expected Reply</span>
+              <textarea id="expectedReply" name="expected_reply" rows="6" placeholder="Paste the expected benchmark reply..."></textarea>
+            </label>
+
+            <label>
+              <span>Generated Reply</span>
+              <textarea id="evaluateGeneratedReply" name="generated_reply" rows="6" placeholder="Paste or generate a reply here..."></textarea>
+            </label>
+
+            <div class="inline-actions">
+              <button class="secondary-btn" id="useGeneratedReplyBtn" type="button">Use generated reply</button>
+              <button class="primary-btn" type="submit">Evaluate Reply</button>
+            </div>
+          </form>
+
+          <div class="output-block">
+            <div class="output-label">Evaluation Result</div>
+            <pre id="evaluateRawBox">Waiting for evaluation...</pre>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

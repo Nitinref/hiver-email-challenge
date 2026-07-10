@@ -1,0 +1,824 @@
+[
+  {
+    "id": 1,
+    "category": "Meeting Scheduling",
+    "industry": "SaaS",
+    "difficulty": "Easy",
+    "tone": "Friendly",
+    "email_subject": "Quick shift on Thursday sync?",
+    "email_body": "Hi Tom, Hope you're doing well! I need to move our weekly product sync from Thursday 10 AM to Thursday 2 PM, since I have a dentist appointment in the morning. Would 2 PM work for you and the rest of the design team? If not, Friday 11 AM is my backup slot. Let me know what suits you best. Thanks so much for being flexible, Priya",
+    "expected_reply": "Hi Priya, Thursday at 2 PM works perfectly for me — I'll update the calendar invite and loop in the design team. No need for the Friday backup. Hope the dentist appointment goes smoothly! See you Thursday. Best, Tom",
+    "reference_style": {
+      "length": "Short",
+      "formality": "Friendly",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Confirm Thursday 2 PM works", "mandatory": true },
+      { "point": "Mention no need for Friday backup", "mandatory": true },
+      { "point": "Friendly closing remark about the dentist appointment", "mandatory": false }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["Thursday 2 PM confirmed"],
+      "must_not_include": ["Do not confirm Friday 11 AM instead", "Do not mention a specific dentist procedure"],
+      "expected_tone": "Friendly",
+      "hallucination_sensitive": true,
+      "critical_information": ["Thursday", "2 PM"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Priya", "Tom"],
+      "organizations": [],
+      "dates": ["Thursday", "Friday"],
+      "times": ["10 AM", "2 PM", "11 AM"],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 2,
+    "category": "Leave Requests",
+    "industry": "Healthcare",
+    "difficulty": "Easy",
+    "tone": "Formal",
+    "email_subject": "Leave request - July 21-23",
+    "email_body": "Dear Mr. Thompson, I would like to request annual leave from July 21st to July 23rd to attend a family event. I have arranged for Nurse Grace Owusu to cover my shifts during this period. Please let me know if this is approved. Thank you, Aisha Bello",
+    "expected_reply": "Dear Aisha, thank you for the advance notice. Your leave from July 21st to July 23rd is approved, and it's great that Grace Owusu has agreed to cover your shifts. Enjoy the family event. Best regards, Mr. Thompson",
+    "reference_style": {
+      "length": "Short",
+      "formality": "Formal",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Approve leave from July 21st to July 23rd", "mandatory": true },
+      { "point": "Acknowledge Grace Owusu covering shifts", "mandatory": true }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["July 21st to July 23rd approved", "Grace Owusu covering shifts"],
+      "must_not_include": ["Do not deny the leave", "Do not mention a different covering nurse"],
+      "expected_tone": "Formal",
+      "hallucination_sensitive": true,
+      "critical_information": ["July 21st", "July 23rd", "Grace Owusu"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Aisha Bello", "Grace Owusu", "Mr. Thompson"],
+      "organizations": [],
+      "dates": ["July 21st", "July 23rd"],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 3,
+    "category": "Interview Scheduling",
+    "industry": "Finance",
+    "difficulty": "Easy",
+    "tone": "Professional",
+    "email_subject": "Interview confirmation - Senior Analyst role",
+    "email_body": "Dear Michael, We'd like to confirm your interview for the Senior Analyst position on July 15th at 10:00 AM via Zoom. The panel will include our Finance Director and Team Lead. Please let us know if this time works, or if you need to reschedule. Looking forward to speaking with you. Best, Elena",
+    "expected_reply": "Dear Elena, thank you for confirming. July 15th at 10:00 AM via Zoom works well for me. I look forward to meeting the Finance Director and Team Lead. Please let me know if there's anything I should prepare beforehand. Best, Michael",
+    "reference_style": {
+      "length": "Short",
+      "formality": "Professional",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Confirm July 15th at 10:00 AM works", "mandatory": true },
+      { "point": "Express readiness to meet the panel", "mandatory": false }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["July 15th at 10:00 AM confirmed"],
+      "must_not_include": ["Do not request a different date or time", "Do not decline the interview"],
+      "expected_tone": "Professional",
+      "hallucination_sensitive": true,
+      "critical_information": ["July 15th", "10:00 AM"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Elena", "Michael Chen"],
+      "organizations": [],
+      "dates": ["July 15th"],
+      "times": ["10:00 AM"],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 4,
+    "category": "HR Queries",
+    "industry": "Education",
+    "difficulty": "Easy",
+    "tone": "Semi-formal",
+    "email_subject": "Question about parental leave policy",
+    "email_body": "Hi HR team, I'm expecting my second child in October and wanted to check how many weeks of paid parental leave I'm entitled to under our current policy, and whether I need to submit anything before then. Thanks in advance, Sofia",
+    "expected_reply": "Hi Sofia, congratulations on the upcoming arrival! Under our current policy, you're entitled to 12 weeks of paid parental leave. Please submit a leave request form along with your expected due date to HR at least 4 weeks before October. Let us know if you have further questions. Best, HR Team",
+    "reference_style": {
+      "length": "Short",
+      "formality": "Semi-formal",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Congratulate on the upcoming child", "mandatory": false },
+      { "point": "State 12 weeks of paid parental leave", "mandatory": true },
+      { "point": "Mention submitting the leave form before October", "mandatory": true }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["12 weeks paid parental leave", "submit form before October"],
+      "must_not_include": ["Do not state a different number of weeks", "Do not require documents unrelated to leave"],
+      "expected_tone": "Semi-formal",
+      "hallucination_sensitive": true,
+      "critical_information": ["October", "12 weeks"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Sofia"],
+      "organizations": [],
+      "dates": ["October"],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 5,
+    "category": "Event Invitations",
+    "industry": "Non-profit",
+    "difficulty": "Easy",
+    "tone": "Friendly",
+    "email_subject": "You're invited: Annual Fundraising Gala, September 12th",
+    "email_body": "Hi Robert, We'd love for you to join us at our Annual Fundraising Gala on September 12th at the Riverside Hall, starting at 6:30 PM. As one of our valued supporters, your presence would mean a lot to us. Could you let us know by August 20th if you and a guest will be able to attend? Warmly, Naledi",
+    "expected_reply": "Hi Naledi, thank you so much for the invitation! I'd be delighted to attend the gala on September 12th at Riverside Hall with a guest. I'll confirm by August 20th as requested. Looking forward to it. Best, Robert",
+    "reference_style": {
+      "length": "Short",
+      "formality": "Friendly",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Accept the invitation", "mandatory": true },
+      { "point": "Confirm September 12th at Riverside Hall", "mandatory": true },
+      { "point": "Mention confirming attendance by August 20th", "mandatory": true }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["September 12th at Riverside Hall", "confirm by August 20th"],
+      "must_not_include": ["Do not decline the invitation", "Do not mention a different venue"],
+      "expected_tone": "Friendly",
+      "hallucination_sensitive": true,
+      "critical_information": ["September 12th", "Riverside Hall", "August 20th"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Naledi Dlamini", "Robert Klein"],
+      "organizations": [],
+      "dates": ["September 12th", "August 20th"],
+      "times": ["6:30 PM"],
+      "locations": ["Riverside Hall"],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 6,
+    "category": "Follow-ups",
+    "industry": "Retail",
+    "difficulty": "Easy",
+    "tone": "Professional",
+    "email_subject": "Following up on the retail POS proposal",
+    "email_body": "Hi Meera, Just following up on the POS system proposal I sent last week. Have you had a chance to review it with your team? I'm happy to answer any questions or set up a quick call this week if that would help move things forward. Best, Daniel",
+    "expected_reply": "Hi Daniel, thanks for following up. We've reviewed the proposal internally and have a couple of questions. A quick call this week would be great — does Thursday afternoon work for you? Best, Meera",
+    "reference_style": {
+      "length": "Short",
+      "formality": "Professional",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Acknowledge the proposal has been reviewed", "mandatory": true },
+      { "point": "Propose a call this week", "mandatory": true }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["a call this week", "Thursday afternoon suggestion"],
+      "must_not_include": ["Do not decline the proposal outright", "Do not mention pricing details not in the email"],
+      "expected_tone": "Professional",
+      "hallucination_sensitive": true,
+      "critical_information": [],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Daniel Osei", "Meera Iyer"],
+      "organizations": [],
+      "dates": [],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 7,
+    "category": "Client Communication",
+    "industry": "Legal",
+    "difficulty": "Medium",
+    "tone": "Formal",
+    "email_subject": "Status update on Thornton case",
+    "email_body": "Dear Mr. Osei, It has been three weeks since our last update on the Thornton contract dispute (Case No. LC-2291). Could you please let me know the current status, and whether the mediation session originally scheduled for July 22nd is still going ahead? We would also like to know if any additional documents are required from our side before that date. Kind regards, Isabelle Laurent",
+    "expected_reply": "Dear Ms. Laurent, thank you for checking in on Case No. LC-2291. The Thornton contract dispute is progressing well, and the mediation session on July 22nd remains confirmed. At this stage, no additional documents are required from your side — we have everything needed for the session. We will send a full status memo before then. Please let us know if you have any questions. Best regards, David Osei",
+    "reference_style": {
+      "length": "Medium",
+      "formality": "Formal",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Confirm mediation on July 22nd is still happening", "mandatory": true },
+      { "point": "State no additional documents are needed", "mandatory": true },
+      { "point": "Mention sending a status memo before the session", "mandatory": false }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["Case LC-2291", "mediation July 22nd confirmed", "no additional documents needed"],
+      "must_not_include": ["Do not say mediation is postponed", "Do not request new documents"],
+      "expected_tone": "Formal",
+      "hallucination_sensitive": true,
+      "critical_information": ["LC-2291", "July 22nd"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Isabelle Laurent", "David Osei"],
+      "organizations": [],
+      "dates": ["July 22nd"],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": ["LC-2291"],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 8,
+    "category": "Customer Support",
+    "industry": "E-commerce",
+    "difficulty": "Medium",
+    "tone": "Apologetic",
+    "email_subject": "Order #88213 still not delivered",
+    "email_body": "Hello, I ordered a laptop stand (Order #88213) on June 30th with 3-5 day delivery, but it still hasn't arrived — it's now July 10th. The tracking hasn't updated since July 2nd. Can you tell me what's happening and whether I'll get a refund or replacement if it doesn't arrive by this weekend? Thanks, Fatima",
+    "expected_reply": "Hi Fatima, we sincerely apologize for the delay with Order #88213. We can see tracking stalled on July 2nd and are escalating with the courier today. If it doesn't arrive by this weekend, we'll process a full refund or send a replacement immediately — whichever you prefer. We'll follow up within 24 hours with an update. Thank you for your patience.",
+    "reference_style": {
+      "length": "Medium",
+      "formality": "Friendly",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Apologize for the delay", "mandatory": true },
+      { "point": "Acknowledge tracking stalled on July 2nd", "mandatory": true },
+      { "point": "Offer refund or replacement if not arrived by the weekend", "mandatory": true },
+      { "point": "Mention a 24-hour follow-up", "mandatory": false }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["Order #88213", "refund or replacement option", "follow up within 24 hours"],
+      "must_not_include": ["Do not guarantee arrival by the weekend", "Do not deny the refund option"],
+      "expected_tone": "Apologetic",
+      "hallucination_sensitive": true,
+      "critical_information": ["Order #88213", "June 30th", "July 2nd", "July 10th"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Fatima"],
+      "organizations": [],
+      "dates": ["June 30th", "July 2nd", "July 10th"],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": ["88213"],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 9,
+    "category": "Sales",
+    "industry": "Manufacturing",
+    "difficulty": "Medium",
+    "tone": "Persuasive",
+    "email_subject": "Special bulk pricing for Q3 steel order",
+    "email_body": "Hi Chidi, Following up on our call — if you increase your Q3 order from 500 to 800 units of the M12 steel bolts, we can offer a 12% discount, bringing the unit price down from $4.20 to $3.70. This offer is valid until July 20th. Given your production ramp-up next quarter, this could be a great time to lock in the lower rate. Let me know if you'd like to move forward or have questions. Best, James",
+    "expected_reply": "Hi James, thanks for the offer. An 800-unit order at $3.70 per unit with the 12% discount sounds appealing given our Q3 ramp-up. We'd like to confirm the delivery schedule before committing — can you share expected lead times for the increased quantity? If that works, we're ready to lock in the offer before July 20th. Best, Chidi",
+    "reference_style": {
+      "length": "Medium",
+      "formality": "Professional",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Acknowledge the discount offer (800 units, $3.70, 12%)", "mandatory": true },
+      { "point": "Ask about delivery lead time before committing", "mandatory": true },
+      { "point": "Mention intent to close before July 20th", "mandatory": false }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["800 units at $3.70", "12% discount", "deadline July 20th"],
+      "must_not_include": ["Do not confirm the order without asking about lead time", "Do not mention a different discount percentage"],
+      "expected_tone": "Professional",
+      "hallucination_sensitive": true,
+      "critical_information": ["500", "800", "$4.20", "$3.70", "12%", "July 20th"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["James Whitfield", "Chidi Okonkwo"],
+      "organizations": [],
+      "dates": ["July 20th"],
+      "times": [],
+      "locations": [],
+      "currencies": ["USD"],
+      "amounts": ["$4.20", "$3.70"],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 10,
+    "category": "Project Updates",
+    "industry": "Consulting",
+    "difficulty": "Medium",
+    "tone": "Professional",
+    "email_subject": "Weekly status - Digital Transformation Project",
+    "email_body": "Hi Omar, Quick update on the Digital Transformation project: Phase 2 (data migration) is 80% complete and on track for the July 18th deadline. We did hit a minor delay integrating the legacy CRM export, which pushed the QA start by 2 days. Could you confirm if the July 25th steering committee meeting is still happening, and should we prepare a live demo or just a slide summary? Thanks, Laura",
+    "expected_reply": "Hi Laura, thanks for the update — good to hear Phase 2 is on track for July 18th despite the CRM delay. Yes, the July 25th steering committee meeting is still happening. Please prepare a live demo rather than just slides, as the stakeholders want to see the migrated data firsthand. Let me know if you need anything from our side. Best, Omar",
+    "reference_style": {
+      "length": "Medium",
+      "formality": "Professional",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Confirm July 25th meeting is happening", "mandatory": true },
+      { "point": "Request a live demo instead of slides", "mandatory": true },
+      { "point": "Acknowledge Phase 2 progress", "mandatory": false }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["July 25th meeting confirmed", "live demo requested"],
+      "must_not_include": ["Do not cancel the meeting", "Do not request slides only"],
+      "expected_tone": "Professional",
+      "hallucination_sensitive": true,
+      "critical_information": ["July 18th", "July 25th"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Laura Bennett", "Omar Haddad"],
+      "organizations": [],
+      "dates": ["July 18th", "July 25th"],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 11,
+    "category": "Product Feedback",
+    "industry": "Telecommunications",
+    "difficulty": "Medium",
+    "tone": "Friendly",
+    "email_subject": "Loving the new app update, one small issue",
+    "email_body": "Hi team, Just wanted to say the new billing dashboard in the app update (v4.3) is much clearer than before — great job! One small thing: the data usage graph resets to zero every time I switch between Wi-Fi and mobile data, which is a bit confusing. Is this a known bug, and will it be fixed in the next update? Thanks, Hiroshi",
+    "expected_reply": "Hi Hiroshi, thank you so much for the kind words about the v4.3 billing dashboard — glad it's landing well! The data usage graph reset when switching networks is a known issue, and our team is already working on a fix planned for the next release. We'll notify you once it's live. Thanks for reporting it!",
+    "reference_style": {
+      "length": "Short",
+      "formality": "Friendly",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Thank for the positive feedback", "mandatory": false },
+      { "point": "Confirm it's a known bug", "mandatory": true },
+      { "point": "Mention a fix is planned for the next release", "mandatory": true }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["v4.3 dashboard praised", "known bug confirmed", "fix planned for next release"],
+      "must_not_include": ["Do not say it's not a known issue", "Do not promise a specific release date not mentioned"],
+      "expected_tone": "Friendly",
+      "hallucination_sensitive": true,
+      "critical_information": ["v4.3"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Hiroshi Tanaka"],
+      "organizations": [],
+      "dates": [],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 12,
+    "category": "Feature Requests",
+    "industry": "Media",
+    "difficulty": "Medium",
+    "tone": "Semi-formal",
+    "email_subject": "Request: bulk export to PDF feature",
+    "email_body": "Hello, Our editorial team frequently needs to export multiple articles to PDF for print archiving, but currently the CMS only supports exporting one article at a time. Would it be possible to add a bulk export feature that lets us select multiple articles and export them as a single PDF or a zipped folder of PDFs? This would save us significant time each week. Is this something on your roadmap? Best, Grace",
+    "expected_reply": "Hi Grace, thanks for the suggestion — bulk PDF export is a great idea and something we've heard from other customers too. It's not currently on our immediate roadmap, but we've logged your request for the product team to review for a future release. We'll let you know if it gets prioritized. Best regards.",
+    "reference_style": {
+      "length": "Short",
+      "formality": "Semi-formal",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Acknowledge the feature request", "mandatory": true },
+      { "point": "State it's not on the immediate roadmap", "mandatory": true },
+      { "point": "Confirm it's logged for future review", "mandatory": true }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["bulk PDF export logged as a request", "not on immediate roadmap"],
+      "must_not_include": ["Do not promise a release date", "Do not say the feature already exists"],
+      "expected_tone": "Semi-formal",
+      "hallucination_sensitive": true,
+      "critical_information": [],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Grace Mensah"],
+      "organizations": [],
+      "dates": [],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 13,
+    "category": "Internal Team Communication",
+    "industry": "Government",
+    "difficulty": "Medium",
+    "tone": "Urgent",
+    "email_subject": "URGENT: Policy compliance deadline moved to July 14th",
+    "email_body": "Team, Please note that the annual data-handling compliance training deadline has been moved up from July 31st to July 14th due to a new audit requirement from the ministry. Everyone must complete the online module and submit the signed acknowledgment form by then. If you haven't started, please prioritize this today. Reach out to HR if you have technical issues accessing the training portal. Thanks for your flexibility, Ana",
+    "expected_reply": "Hi Ana, thanks for the heads up on the new July 14th deadline. I'll complete the online module and submit the acknowledgment form today to make sure I'm compliant well ahead of time. I'll reach out to HR if I hit any access issues. Thanks for flagging this so quickly.",
+    "reference_style": {
+      "length": "Short",
+      "formality": "Professional",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Acknowledge the new July 14th deadline", "mandatory": true },
+      { "point": "Commit to completing the module and form today", "mandatory": true }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["July 14th deadline acknowledged"],
+      "must_not_include": ["Do not reference the old July 31st deadline as still valid"],
+      "expected_tone": "Urgent",
+      "hallucination_sensitive": true,
+      "critical_information": ["July 31st", "July 14th"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Ana Kowalski"],
+      "organizations": [],
+      "dates": ["July 31st", "July 14th"],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 14,
+    "category": "Account Issues",
+    "industry": "Travel",
+    "difficulty": "Medium",
+    "tone": "Apologetic",
+    "email_subject": "Locked out of my account",
+    "email_body": "Hi, I tried logging into my travel rewards account this morning and it says my account is locked due to too many failed attempts. I need access urgently since I have a flight booking to finalize today. Can you please unlock it or tell me what I need to do? Thanks, Diego",
+    "expected_reply": "Hi Diego, we're sorry for the trouble accessing your account today. To unlock it securely, could you please confirm the email address or account ID associated with your travel rewards account? Once confirmed, we'll verify your identity and restore access as quickly as possible.",
+    "reference_style": {
+      "length": "Short",
+      "formality": "Friendly",
+      "should_ask_clarification": true
+    },
+    "key_points": [
+      { "point": "Apologize for the inconvenience", "mandatory": true },
+      { "point": "Ask for the account email or ID to verify identity", "mandatory": true },
+      { "point": "Reassure quick restoration once verified", "mandatory": false }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["request for account email or ID"],
+      "must_not_include": ["Do not unlock the account without verification", "Do not assume the account email"],
+      "expected_tone": "Apologetic",
+      "hallucination_sensitive": true,
+      "critical_information": [],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Diego Fernandez"],
+      "organizations": [],
+      "dates": [],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 15,
+    "category": "Partnership Requests",
+    "industry": "Real Estate",
+    "difficulty": "Medium",
+    "tone": "Persuasive",
+    "email_subject": "Proposal: Co-marketing partnership for new listings",
+    "email_body": "Hello, I'm reaching out from Bright Homes Realty to propose a co-marketing partnership. We'd like to jointly promote a new set of listings in the downtown district through shared social media campaigns and an open house event this September. We believe combining our client networks could boost visibility for both firms significantly. Would your team be open to a call next week to discuss details and potential revenue-sharing terms? Best, Amara",
+    "expected_reply": "Hi Amara, thank you for reaching out — a co-marketing partnership for the downtown listings sounds promising, especially with the September open house idea. We're open to a call next week to discuss details, including revenue-sharing terms. Could you share a couple of time slots that work for you? Looking forward to exploring this further.",
+    "reference_style": {
+      "length": "Medium",
+      "formality": "Professional",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Express interest in the partnership", "mandatory": true },
+      { "point": "Agree to a call next week", "mandatory": true },
+      { "point": "Ask for time slots", "mandatory": false },
+      { "point": "Mention revenue-sharing discussion", "mandatory": true }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["agreement to a call next week", "mention of revenue-sharing terms discussion"],
+      "must_not_include": ["Do not decline the partnership", "Do not commit to a specific revenue split"],
+      "expected_tone": "Persuasive",
+      "hallucination_sensitive": true,
+      "critical_information": ["September"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Amara Chukwu"],
+      "organizations": ["Bright Homes Realty", "Northstar Properties"],
+      "dates": ["September"],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 16,
+    "category": "Miscellaneous Business Emails",
+    "industry": "Logistics",
+    "difficulty": "Medium",
+    "tone": "Professional",
+    "email_subject": "Office relocation update - new adress from August 1st",
+    "email_body": "Hi all, Just a quick note that our office will be relocating to 245 Harbor Street, Unit 12, starting August 1st. Please update any shipping labels or business cards accordingly - this wil be affecting deliveries during the transition week (July 28th-31st), so hold any non-urgent shipments until August 4th if possible. IT will handle network setup at the new adress over the weekend of July 26th. Let us know if you have questions. Thanks, Karim",
+    "expected_reply": "Hi Karim, thanks for the update on the move to 245 Harbor Street, Unit 12, starting August 1st. I'll update our shipping labels and hold any non-urgent shipments until August 4th as suggested. Good to know IT will handle network setup over the weekend of July 26th. Let me know if there's anything else needed from our end.",
+    "reference_style": {
+      "length": "Medium",
+      "formality": "Professional",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Acknowledge the new address and date", "mandatory": true },
+      { "point": "Agree to hold shipments until August 4th", "mandatory": true },
+      { "point": "Note IT setup weekend", "mandatory": false }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["245 Harbor Street, Unit 12", "hold shipments until August 4th"],
+      "must_not_include": ["Do not give an incorrect address", "Do not ignore the shipment hold instruction"],
+      "expected_tone": "Professional",
+      "hallucination_sensitive": true,
+      "critical_information": ["245 Harbor Street, Unit 12", "August 1st", "July 28th", "July 31st", "August 4th", "July 26th"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Karim Belhadj"],
+      "organizations": [],
+      "dates": ["August 1st", "July 28th", "July 31st", "August 4th", "July 26th"],
+      "times": [],
+      "locations": ["245 Harbor Street, Unit 12"],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 17,
+    "category": "Bug Reports",
+    "industry": "SaaS",
+    "difficulty": "Hard",
+    "tone": "Urgent",
+    "email_subject": "URGENT: Checkout API failing intermittently - need ETA today",
+    "email_body": "Hi team, Since around 9:15 AM UTC today, our checkout API integration with your payment gateway has been returning intermittent 502 errors — roughly 1 in 5 requests are failing. This is impacting live customers on our production environment (order-service-prod). Ticket #48213 was opened an hour ago but we haven't heard back. Can you confirm: (1) whether this is a known issue on your end, (2) what's causing the intermittent failures, and (3) an ETA for a fix? We also need to know if we should temporarily fall back to the sandbox environment while this is resolved. Given the volume of failed transactions, we need a response within the next 2 hours, or we'll have to pause checkout entirely and escalate to our account manager, Lena Fischer. Thanks, Alex",
+    "expected_reply": "Hi Alex, thanks for flagging this immediately. We can confirm ticket #48213 is linked to a known issue with our payment gateway causing the intermittent 502 errors on order-service-prod since 9:15 AM UTC — a fix is being deployed within the next 90 minutes. Please do not switch to the sandbox environment, as that could cause data mismatches; we recommend holding steady on production. We'll update ticket #48213 as soon as the fix is live and will notify Lena Fischer directly if the timeline shifts. Thank you for your patience.",
+    "reference_style": {
+      "length": "Medium",
+      "formality": "Professional",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Confirm it's a known issue", "mandatory": true },
+      { "point": "Reference ticket #48213", "mandatory": true },
+      { "point": "Give an ETA (90 minutes)", "mandatory": true },
+      { "point": "Advise against switching to sandbox", "mandatory": true },
+      { "point": "Mention notifying Lena Fischer if timeline shifts", "mandatory": false }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["ticket #48213", "ETA within 90 minutes", "advise against sandbox switch"],
+      "must_not_include": ["Do not promise an immediate fix", "Do not confirm a root cause beyond what's stated", "Do not suggest pausing checkout"],
+      "expected_tone": "Urgent",
+      "hallucination_sensitive": true,
+      "critical_information": ["ticket #48213", "order-service-prod", "9:15 AM UTC", "Lena Fischer"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Alex Kim", "Lena Fischer"],
+      "organizations": [],
+      "dates": [],
+      "times": ["9:15 AM UTC"],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": ["48213"],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 18,
+    "category": "Technical Discussions",
+    "industry": "Telecommunications",
+    "difficulty": "Hard",
+    "tone": "Professional",
+    "email_subject": "Re: API v3 migration timeline - conflicting dates?",
+    "email_body": "Hi Raj, I'm a bit confused after yesterday's thread. In your email on Monday you said the v3 API migration would go live on August 5th, but the architecture doc updated yesterday lists August 12th as the cutover date. Which one is correct? Also, our reporting module depends on the /accounts/v2 endpoint being deprecated only after the new /accounts/v3 endpoint is fully stable — has that dependency been confirmed with the platform team? Lastly, can you clarify whether we need to update our webhook signatures before or after the cutover? We're trying to plan our QA sprint around this and can't lock dates until we hear back. Thanks, Sofia",
+    "expected_reply": "Hi Sofia, apologies for the confusion — August 12th is the correct cutover date; the architecture doc supersedes Monday's email. The platform team has confirmed /accounts/v2 will only be deprecated once /accounts/v3 is verified stable, so that dependency is protected. For webhook signatures, please update them before the cutover to avoid any gap in verification. Let me know if you'd like a short call to align the QA sprint schedule around August 12th. Thanks for catching the discrepancy.",
+    "reference_style": {
+      "length": "Medium",
+      "formality": "Professional",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Clarify the correct cutover date is August 12th", "mandatory": true },
+      { "point": "Confirm the v2/v3 dependency has been verified", "mandatory": true },
+      { "point": "Clarify webhook signatures should be updated before cutover", "mandatory": true }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["August 12th as the correct date", "dependency confirmed by the platform team", "update webhooks before cutover"],
+      "must_not_include": ["Do not confirm August 5th as correct", "Do not say webhooks should be updated after cutover"],
+      "expected_tone": "Professional",
+      "hallucination_sensitive": true,
+      "critical_information": ["August 5th", "August 12th", "/accounts/v2", "/accounts/v3"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Sofia Alvarez", "Raj Patel"],
+      "organizations": [],
+      "dates": ["August 5th", "August 12th"],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 19,
+    "category": "Invoice & Payments",
+    "industry": "Finance",
+    "difficulty": "Hard",
+    "tone": "Formal",
+    "email_subject": "Discrepancy on Invoice INV-2291 - payment on hold",
+    "email_body": "Dear Accounts Team, We've reviewed Invoice INV-2291 for $18,450 dated June 28th and found a discrepancy: the invoice lists 3 consulting days at $2,500/day plus a $10,950 licensing fee, but our contract states the licensing fee should be $9,500. We are placing payment on hold until this is resolved. Our finance controller needs written confirmation of the corrected amount by end of day Friday, July 17th, since our payment run closes that afternoon. Could you please issue a corrected invoice or confirm the $10,950 figure is accurate with supporting documentation? Regards, Marcus Webb, Chief Financial Officer, Whitfield & Cole Ltd.",
+    "expected_reply": "Dear Mr. Webb, thank you for flagging this discrepancy on Invoice INV-2291. We've reviewed our records and confirm the licensing fee should indeed be $9,500 per the contract, not $10,950 as originally billed. A corrected invoice reflecting a total of $17,000 ($7,500 consulting plus $9,500 licensing) will be issued and sent to you by Wednesday, July 15th, well ahead of your Friday, July 17th payment run deadline. We apologize for the error and appreciate you bringing it to our attention.",
+    "reference_style": {
+      "length": "Medium",
+      "formality": "Formal",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Confirm $9,500 licensing fee is correct", "mandatory": true },
+      { "point": "State the corrected invoice total ($17,000)", "mandatory": true },
+      { "point": "Commit to delivering before the July 17th deadline", "mandatory": true },
+      { "point": "Apologize for the billing error", "mandatory": true }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["$9,500 licensing fee confirmed correct", "corrected invoice total $17,000", "delivered before July 17th"],
+      "must_not_include": ["Do not confirm $10,950 as correct", "Do not miss the Friday deadline"],
+      "expected_tone": "Formal",
+      "hallucination_sensitive": true,
+      "critical_information": ["INV-2291", "$18,450", "$2,500", "$10,950", "$9,500", "July 17th"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Marcus Webb"],
+      "organizations": ["Whitfield & Cole Ltd."],
+      "dates": ["June 28th", "July 17th", "July 15th"],
+      "times": [],
+      "locations": [],
+      "currencies": ["USD"],
+      "amounts": ["$18,450", "$2,500", "$10,950", "$9,500", "$17,000", "$7,500"],
+      "invoice_numbers": ["INV-2291"],
+      "ticket_ids": [],
+      "order_numbers": [],
+      "meeting_links": []
+    }
+  },
+  {
+    "id": 20,
+    "category": "Vendor Communication",
+    "industry": "Manufacturing",
+    "difficulty": "Hard",
+    "tone": "Urgent",
+    "email_subject": "Urgent: Steel component delay affects production line 3",
+    "email_body": "Hi Hannah, Your team's update on PO-77456 says the steel brackets won't ship until August 2nd instead of the originally confirmed July 20th. This 13-day delay directly impacts Production Line 3, which is scheduled to start assembly on July 25th and depends entirely on these brackets. We have two other vendors' shipments (motors and casings) already staged and waiting, so every day of delay adds storage costs on our end. Can you: 1) confirm the earliest possible expedited shipping option, even at extra cost, and 2) tell us whether partial shipment of at least half the order by July 25th is possible? We need an answer by end of day tomorrow to adjust our production schedule. Thanks, Wei",
+    "expected_reply": "Hi Wei, thank you for the urgent flag on PO-77456. We can expedite shipping via air freight at an additional cost, which would get the brackets to you by July 24th — just in time for Production Line 3's July 25th start. Unfortunately, a partial shipment of half the order isn't feasible before July 25th, as the batch is finishing production together. We'll confirm the exact expedited freight cost and send it over by end of day tomorrow so you can plan accordingly. Apologies for the disruption this has caused.",
+    "reference_style": {
+      "length": "Medium",
+      "formality": "Professional",
+      "should_ask_clarification": false
+    },
+    "key_points": [
+      { "point": "Offer expedited shipping arriving by July 24th", "mandatory": true },
+      { "point": "Decline partial shipment before July 25th", "mandatory": true },
+      { "point": "Commit to sending cost details by tomorrow", "mandatory": true },
+      { "point": "Apologize for the disruption", "mandatory": false }
+    ],
+    "evaluation_criteria": {
+      "must_include": ["expedited air freight by July 24th", "partial shipment not feasible before July 25th"],
+      "must_not_include": ["Do not confirm partial shipment is possible", "Do not promise August 2nd date is fixed"],
+      "expected_tone": "Urgent",
+      "hallucination_sensitive": true,
+      "critical_information": ["PO-77456", "July 20th", "August 2nd", "July 25th", "July 24th"],
+      "evaluation_weights": { "correctness": 40, "completeness": 25, "tone": 15, "hallucination": 20 }
+    },
+    "entities": {
+      "people": ["Wei Zhang", "Hannah Ostrowski"],
+      "organizations": [],
+      "dates": ["July 20th", "August 2nd", "July 25th", "July 24th"],
+      "times": [],
+      "locations": [],
+      "currencies": [],
+      "amounts": [],
+      "invoice_numbers": [],
+      "ticket_ids": [],
+      "order_numbers": ["PO-77456"],
+      "meeting_links": []
+    }
+  }
+]
